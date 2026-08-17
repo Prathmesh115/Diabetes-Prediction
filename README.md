@@ -30,3 +30,5 @@ whether a person is likely to have diabetes based on medical inputs.
 
 4. Run frontend
    python -m streamlit run front_end.py
+
+5.
